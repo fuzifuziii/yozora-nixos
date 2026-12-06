@@ -2,22 +2,21 @@
 
 ## Included Software
 
-| Component       | Package    |
-| --------------- | ---------- |
-| WM              | Mango      |
-| Widgets         | Quickshell |
-| Terminal        | Kitty      |
-| Shell           | Fish       |
+| Component       | Package       |
+| --------------- | ------------- |
+| WM              | Hyprland      |
+| Widgets         | Quickshell    |
+| Terminal        | Kitty         |
+| Shell           | Fish          |
 
 ## Basic binds
 
-| Bind            | Module    |
-| --------------- | --------- |
-| Super           | Apps      |
-| Super + D       | Menu      |
-| Super + K       | Binds     |
-| Super + V       | Clipboard |
-| Super + Period  | Symbol    |
+| Bind            | Module         |
+| --------------- | -------------- |
+| Super           | Apps           |
+| Super + D       | Wallpaper      |
+| Super + V       | Clipboard      |
+| Super + Period  | Symbol         |
 
 ## Screenshots
 
