@@ -1,0 +1,20 @@
+{
+  imports = [
+    ./system.nix
+    ./display.nix
+    ./programs.nix
+    ./audio.nix
+    ./boot.nix
+    ./hardware.nix
+    ./hyprland.nix
+    ./network.nix
+    ./nh.nix
+    ./printing.nix
+    ./user.nix
+    ./xdg.nix
+    ./nixld.nix
+    ./stylix.nix
+    #./stylix.nix
+    #./virt.nix
+  ];
+}

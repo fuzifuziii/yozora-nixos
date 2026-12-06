@@ -1,24 +1,21 @@
-{ config, lib, pkgs, pkgs-stable, inputs, ... }:
+{ config, lib, pkgs, ... }:
 
 {
   imports =
     [ 
       ./hardware-configuration.nix
-      ./system.nix
-      ./nvidia.nix
-      ./services.nix
-      ./programs.nix
-      ./mango.nix
-      ./virt.nix
+      ./modules
     ];
-    
+
   nixpkgs.config.allowUnfree = true;
   hardware.enableRedistributableFirmware = true;
 
-  nix.settings = {
-    access-tokens = [ "" ];
-    experimental-features = [ "nix-command" "flakes" ];
-  };
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
-  system.stateVersion = "26.05";
+  documentation.nixos.enable = false;
+  networking.firewall.enable = false;
+
+  system.stateVersion = "26.11";
+
 }
+

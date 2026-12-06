@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+background=$(fuzi-theme-bg-switcher)
+[[ -n "$background" ]] && fuzi-theme-bg-set "$background"

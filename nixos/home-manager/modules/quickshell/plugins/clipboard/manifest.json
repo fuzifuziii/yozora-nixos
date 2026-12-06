@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "fuzi.clipboard",
+  "name": "Clipboard",
+  "version": "1.0.0",
+  "author": "Fuzi",
+  "description": "View and paste text and images from cliphist history",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "Clipboard.qml"
+  }
+}

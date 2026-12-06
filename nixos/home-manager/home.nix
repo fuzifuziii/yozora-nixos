@@ -1,19 +1,19 @@
-{ inputs, pkgs, ... }:
 {
   imports = [
-    ./theme.nix
-    ./programs.nix
-
-    ./programs/fastfetch.nix
-    ./programs/kitty.nix
-    ./programs/fish.nix
-
-    ./mango.nix
-    ./quickshell.nix
+    ./modules
+    #./home-packages.nix
   ];
 
-  home.username = "fuzifuziii";
-  home.homeDirectory = "/home/fuzifuziii";
+  home = {
+    username = "fuzifuziii";
+    homeDirectory = "/home/fuzifuziii";
+    stateVersion = "26.11";
 
-  home.stateVersion = "26.05"; 
+    sessionVariables = {
+      EDITOR = "nvim";
+      VISUAL = "nvim";
+      TERMINAL = "alacritty";
+    };
+
+  };
 }
