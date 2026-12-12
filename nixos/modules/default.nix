@@ -14,7 +14,7 @@
     ./xdg.nix
     ./nixld.nix
     ./stylix.nix
-    #./stylix.nix
+    ./msi.nix
     #./virt.nix
   ];
 }

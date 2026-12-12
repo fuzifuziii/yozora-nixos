@@ -381,7 +381,7 @@ BarWidget {
 
   Process {
     id: cavaProc
-    command: ["cava", "-p", Quickshell.env("FUZI_PATH") + "/config/cava/fuzi-media.conf"]
+    command: ["cava", "-p", Quickshell.shellDir + "/config/cava/fuzi-media.conf"]
     running: root.popupOpen && root.playing
     stdout: SplitParser { onRead: function(line) { root.updateCava(line) } }
     onRunningChanged: if (!running) root.cavaLevels = []

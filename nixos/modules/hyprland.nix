@@ -1,5 +1,7 @@
 { pkgs, ... }:
 {
+  qt.enable = true;
+
   environment.systemPackages = with pkgs; [
   (symlinkJoin {
     name = "systemsettings-wrapped";
@@ -22,6 +24,12 @@
         ])}"
     '';
   })
+
+    # Qt integration
+    kdePackages.plasma-integration
+    kdePackages.plasma-integration.qt5
+    kdePackages.breeze
+    kdePackages.breeze.qt5
 
     # Base
     quickshell

@@ -489,7 +489,7 @@
         {
           _args = [
             "SUPER + SHIFT + D"
-            (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("discord")'')
+            (lib.generators.mkLuaInline ''hl.dsp.exec_cmd("discord-phoenix")'')
           ];
         }
 

@@ -11,7 +11,6 @@ Item {
   id: root
 
   // Injected by fuzi-shell when this plugin is summoned.
-  property string fuziPath: Quickshell.env("FUZI_PATH")
   property var shell: null
   property var manifest: null
 
@@ -48,7 +47,7 @@ Item {
   // JSONC menu definitions. The shell parses both at startup and merges
   // the user file on top of the defaults, so the keybind → IPC → visible
   // path doesn't have to shell out to bash + jq on every open.
-  property string defaultMenuPath: fuziPath + "/config/fuzi-menu.jsonc"
+  property string defaultMenuPath: Quickshell.shellDir + "/config/fuzi-menu.jsonc"
   property string userMenuPath: Quickshell.env("HOME") + "/.config/quickshell/extensions/fuzi-menu.jsonc"
   property var defaultMenuItems: []
   property var userMenuItems: []

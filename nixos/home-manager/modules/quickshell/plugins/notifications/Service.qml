@@ -19,10 +19,9 @@ Item {
 
   property string fuziPath: Quickshell.env("FUZI_PATH")
   readonly property string home: Quickshell.env("HOME")
-  // History + DND live under XDG_STATE_HOME: they're persistent user state
-  // (history of received notifications, last-set DND preference), not
-  // regeneratable cache that a `rm -rf ~/.cache` should wipe.
-  readonly property string stateDir: home + "/.local/share/fuzi/config/"
+  // History + DND live in the writable Fuzi data directory, not the
+  // Home Manager-managed shell bundle or the disposable cache.
+  readonly property string stateDir: home + "/.local/share/fuzi/"
   readonly property string historyPath: stateDir + "notifications.json"
   // Thumbnails copied from /tmp screenshots are genuinely disposable — if
   // they vanish the row just renders without an image — so they stay in
@@ -638,7 +637,9 @@ Item {
 
   Process {
     id: ensureDirsProc
-    command: ["mkdir", "-p", service.stateDir, service.imageCacheDir]
+    // Seed a private file for first-run saves without truncating an existing one.
+    command: ["bash", "-c", "umask 077; mkdir -p -- \"$1\" \"$2\" && : >> \"$3\"",
+      "fuzi-notifications-init", service.stateDir, service.imageCacheDir, service.historyPath]
     running: false
   }
 

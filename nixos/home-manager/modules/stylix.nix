@@ -1,10 +1,12 @@
 { pkgs, config, ... }:
 
 {
-  stylix.targets = {
-    kitty.enable = false;
-    fish.enable = false;
-    nixos-icons.enable = false;
+  stylix = {
+    targets = {
+      qt.enable = false;
+      kitty.enable = false;
+      fish.enable = false;
+      nixos-icons.enable = false;
+    };
   };
 }
-
